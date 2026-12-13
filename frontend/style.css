@@ -1,0 +1,29 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #0f1115; color: #e8e8e8; }
+header { padding: 14px 24px; background: #15181f; border-bottom: 1px solid #2a2e38; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+h1 { margin: 0; font-size: 20px; font-weight: 500; }
+.header-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.badge { font-size: 12px; padding: 5px 10px; border-radius: 999px; background: #222733; color: #a8adbb; border: 1px solid #323846; }
+.phone-badge { font-size: 12px; padding: 5px 11px; border-radius: 999px; background: #1b2824; color: #5dcaa5; border: 1px solid #2c4a3f; font-weight: 500; }
+button { background: #D85A30; color: #fff; border: none; padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 500; }
+button:hover { opacity: 0.9; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 24px; }
+.card { background: #181b22; border: 1px solid #2a2e38; border-radius: 10px; padding: 16px; }
+.card h2 { margin: 0 0 12px; font-size: 15px; font-weight: 500; color: #a8adbb; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #2a2e38; }
+.granted, .ok { color: #5dcaa5; font-weight: 500; }
+.denied, .alert-tag { color: #e24b4a; font-weight: 600; }
+.pending { color: #e8b339; }
+.wide { grid-column: span 2; }
+canvas { max-height: 260px; }
+.fc-row { display: flex; gap: 28px; flex-wrap: wrap; align-items: baseline; }
+.fc-metric .lbl { font-size: 12px; color: #a8adbb; }
+.fc-metric .val { font-size: 26px; font-weight: 500; }
+.fc-metric .val.small { font-size: 15px; }
+.fc-status { margin-top: 12px; padding: 8px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; display: inline-block; }
+.fc-ok { background: #1b2824; color: #5dcaa5; }
+.fc-warn { background: #2e2814; color: #e8b339; }
+.fc-bad { background: #2e1a1a; color: #e24b4a; }
+.fc-note { margin-top: 10px; font-size: 12px; color: #7d8393; }
+.empty { color: #777; }
+@media (max-width: 800px) { .grid { grid-template-columns: 1fr; } .wide { grid-column: span 1; } }
