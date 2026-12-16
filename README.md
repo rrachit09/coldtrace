@@ -4,9 +4,6 @@ A cold-chain monitoring prototype built around an Arduino Uno. It reads temperat
 
 > **Status:** v1 is a hobby prototype, not production software. The dashboard has no login and the temperature sensor is low-accuracy (see [Known limitations](#known-limitations)). A more robust v2 is planned (see [Roadmap](#roadmap)).
 
-<!-- Add a screenshot of the dashboard here:
-![ColdTrace dashboard](docs/dashboard.png)
--->
 
 ## Features
 
@@ -185,16 +182,3 @@ This writes `models/coldvault_model.pkl` and `reports/metrics.json`. The trainin
 - Anyone who can reach the server can trigger the test call.
 - Public MQTT brokers are readable by anyone who knows the topic.
 - RFID UIDs come from outside, so everything shown in the dashboard is HTML-escaped.
-
-## Roadmap
-
-Planned ideas for v2, not promises:
-
-- Better temperature sensor (DHT22 or DS18B20)
-- Authentication for the dashboard
-- Multi-horizon forecasts (30 / 60 / 120 min) and trend features
-- Support for multiple sensors per shipment
-
-## License
-
-Add a license here (for example MIT) and include a `LICENSE` file.
